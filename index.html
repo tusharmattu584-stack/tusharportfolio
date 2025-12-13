@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Tushar </title>
+<title>Tushar | Portfolio</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;scroll-behavior:smooth;}
 body{overflow-x:hidden;background:#02020a;color:#fff;}
@@ -11,12 +11,12 @@ body{overflow-x:hidden;background:#02020a;color:#fff;}
 /* === 3D Background === */
 #bgCanvas{position:fixed;top:0;left:0;width:100%;height:100%;z-index:-10;}
 
-/* === Glass Navbar === */
+/* === Navbar === */
 .navbar{
  position:fixed;top:0;left:0;width:100%;
- background:rgba(223, 168, 255, 0.45);
+ background:rgba(223,168,255,0.45);
  backdrop-filter:blur(20px) saturate(160%);
- border-bottom:1px solid rgb(140, 153, 222);
+ border-bottom:1px solid rgb(140,153,222);
  display:flex;justify-content:space-between;align-items:center;
  padding:15px 40px;z-index:10;
 }
@@ -49,7 +49,6 @@ body{overflow-x:hidden;background:#02020a;color:#fff;}
 }
 
 /* === Hero === */
-/* ======= UPGRADED HERO SECTION ======= */
 .hero {
   position: relative;
   min-height: 70vh;
@@ -83,19 +82,16 @@ body{overflow-x:hidden;background:#02020a;color:#fff;}
   width: 180px; height: 180px;
   top: 15%; left: 10%;
   background: radial-gradient(circle, rgba(0,234,255,0.4), transparent 70%);
-  animation-delay: 0s;
 }
 .circle:nth-child(2) {
   width: 250px; height: 250px;
   bottom: 10%; right: 12%;
   background: radial-gradient(circle, rgba(255,110,199,0.4), transparent 70%);
-  animation-delay: 2s;
 }
 .circle:nth-child(3) {
   width: 200px; height: 200px;
   top: 60%; left: 40%;
   background: radial-gradient(circle, rgba(255,179,71,0.4), transparent 70%);
-  animation-delay: 4s;
 }
 
 @keyframes floatAnim {
@@ -104,7 +100,6 @@ body{overflow-x:hidden;background:#02020a;color:#fff;}
   100% { transform: translateY(0) scale(1); }
 }
 
-/* Hero content */
 .hero-content {
   max-width: 700px;
   z-index: 2;
@@ -120,53 +115,11 @@ body{overflow-x:hidden;background:#02020a;color:#fff;}
   font-weight: 700;
 }
 
-.hero p {
-  font-size: 16px;
+.hero h3 {
+  font-size: 18px;
   color: #d1d5db;
-  line-height: 1.8;
-  margin-bottom: 25px;
+  margin-top: 10px;
 }
-
-.hero-buttons {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 15px;
-}
-
-.btn-primary {
-  padding: 10px 28px;
-  border: none;
-  border-radius: 30px;
-  font-weight: 600;
-  cursor: pointer;
-  background: linear-gradient(135deg, #00eaff, #ff6ec7);
-  color: #000;
-  transition: 0.3s;
-  box-shadow: 0 0 20px rgba(255,255,255,0.1);
-}
-
-.btn-primary:hover {
-  transform: scale(1.07);
-  box-shadow: 0 0 30px rgba(0,234,255,0.7);
-}
-
-.btn-secondary {
-  padding: 10px 28px;
-  border-radius: 30px;
-  border: 1px solid rgba(255,255,255,0.3);
-  background: transparent;
-  color: #fff;
-  font-weight: 600;
-  cursor: pointer;
-  transition: 0.3s;
-}
-
-.btn-secondary:hover {
-  background: rgba(255,255,255,0.15);
-  transform: scale(1.07);
-}
-
 
 /* === About === */
 .about-section {
@@ -178,7 +131,6 @@ body{overflow-x:hidden;background:#02020a;color:#fff;}
   text-align: center;
   padding: 120px 10% 80px 10%;
 }
-
 .about-section h1 {
   font-size: 45px;
   background: linear-gradient(90deg, #ff6ec7, #00eaff, #ffb347);
@@ -186,7 +138,6 @@ body{overflow-x:hidden;background:#02020a;color:#fff;}
   -webkit-text-fill-color: transparent;
   margin-bottom: 20px;
 }
-
 .about-section p {
   max-width: 850px;
   font-size: 16px;
@@ -205,7 +156,7 @@ body{overflow-x:hidden;background:#02020a;color:#fff;}
   box-shadow: 0 0 25px rgba(0,234,255,0.3);
 }
 
-/* ===== INFO CARDS ===== */
+/* Cards */
 .about-cards {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
@@ -214,7 +165,6 @@ body{overflow-x:hidden;background:#02020a;color:#fff;}
   width: 100%;
   max-width: 900px;
 }
-
 .card {
   background: rgba(255,255,255,0.08);
   border-radius: 15px;
@@ -228,400 +178,106 @@ body{overflow-x:hidden;background:#02020a;color:#fff;}
   transform: translateY(-8px) scale(1.02);
   box-shadow: 0 0 30px rgba(255,255,255,0.2);
 }
-.card h3 {
-  color: #00eaff;
-  margin-bottom: 8px;
-}
-.card p {
-  color: #ccc;
-  font-size: 14px;
-  line-height: 1.6;
-}
+.card h3 {color:#00eaff;margin-bottom:8px;}
+.card p {color:#ccc;font-size:14px;line-height:1.6;}
 
-/* ===== RESPONSIVE ===== */
-@media (max-width: 768px) {
-  .about-section h1 { font-size: 32px; }
-  .about-section p { font-size: 14px; padding: 18px; }
-  .card { font-size: 13px; }
-}
-
-/* === Skills (new circular glowing style) === */
-/* ===========================
-   SKILL PAGE UPGRADE
-   =========================== */
-
-.skill-section {
-  text-align: center;
-  color: #fff;
-  position: relative;
-}
-
+/* === Skills === */
+.skill-section {text-align:center;}
 .skills-intro {
-  max-width: 700px;
-  margin: 0 auto 40px auto;
-  color: #cbd5f5;
-  line-height: 1.8;
-  background: rgba(255,255,255,0.05);
-  border-radius: 15px;
-  padding: 20px 25px;
-  border: 1px solid rgba(255,255,255,0.1);
-  box-shadow: 0 0 20px rgba(255,255,255,0.05);
-  backdrop-filter: blur(8px);
+  max-width:700px;margin:0 auto 40px auto;
+  color:#cbd5f5;line-height:1.8;
+  background:rgba(255,255,255,0.05);
+  border-radius:15px;padding:20px 25px;
+  border:1px solid rgba(255,255,255,0.1);
+  backdrop-filter:blur(8px);
 }
-
-.skills-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-  gap: 25px;
-}
-
+.skills-grid {display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:25px;}
 .skill-card {
-  background: rgba(255,255,255,0.07);
-  border: 1px solid rgba(255,255,255,0.1);
-  border-radius: 18px;
-  padding: 25px;
-  transition: 0.4s ease;
-  box-shadow: inset 0 0 15px rgba(255,255,255,0.05);
-  backdrop-filter: blur(10px);
+  background:rgba(255,255,255,0.07);
+  border:1px solid rgba(255,255,255,0.1);
+  border-radius:18px;padding:25px;
+  transition:0.4s ease;
+  box-shadow:inset 0 0 15px rgba(255,255,255,0.05);
 }
-.skill-card:hover {
-  transform: translateY(-8px) scale(1.03);
-  box-shadow: 0 0 30px rgba(0,234,255,0.3);
-}
-
-.skill-card h3 {
-  color: #00eaff;
-  font-size: 18px;
-  margin-bottom: 10px;
-}
-
-.skill-card p {
-  color: #d1d5db;
-  font-size: 14px;
-  margin-top: 10px;
-  line-height: 1.6;
-}
-
-/* Progress Bars */
+.skill-card:hover {transform:translateY(-8px) scale(1.03);box-shadow:0 0 30px rgba(0,234,255,0.3);}
+.skill-card h3 {color:#00eaff;font-size:18px;margin-bottom:10px;}
+.skill-card p {color:#d1d5db;font-size:14px;margin-top:10px;line-height:1.6;}
 .bar {
-  width: 100%;
-  height: 10px;
-  background: rgba(255,255,255,0.1);
-  border-radius: 10px;
-  overflow: hidden;
-  margin-bottom: 8px;
-  position: relative;
+  width:100%;height:10px;background:rgba(255,255,255,0.1);
+  border-radius:10px;overflow:hidden;margin-bottom:8px;
+  position:relative;
 }
 .fill {
-  position: absolute;
-  height: 100%;
-  width: var(--width);
-  background: linear-gradient(90deg, #00eaff, #ff6ec7, #ffb347);
-  border-radius: 10px;
-  box-shadow: 0 0 15px rgba(0,234,255,0.3);
-  animation: fillAnim 2s ease-out forwards;
+  position:absolute;height:100%;width:var(--width);
+  background:linear-gradient(90deg,#00eaff,#ff6ec7,#ffb347);
+  border-radius:10px;animation:fillAnim 2s ease-out forwards;
 }
-
-@keyframes fillAnim {
-  0% { width: 0; }
-  100% { width: var(--width); }
-}
-
-/* Responsive */
-@media (max-width: 768px) {
-  .skills-intro { font-size: 14px; }
-  .skill-card h3 { font-size: 16px; }
-}
+@keyframes fillAnim {0%{width:0;}100%{width:var(--width);}}
 
 /* === Projects === */
-.project-grid{
- display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:25px;
-}
-.project-card{
- border-radius:18px;padding:24px;text-align:center;
- background:linear-gradient(135deg,rgba(8,12,40,0.9),rgba(20,5,40,0.95));
- border:1px solid rgba(123,97,255,0.4);
- box-shadow:0 0 25px rgba(0,0,0,.8);transition:.35s;
+.project-grid {display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:25px;}
+.project-card {
+  border-radius:18px;padding:24px;text-align:center;
+  background:linear-gradient(135deg,rgba(8,12,40,0.9),rgba(20,5,40,0.95));
+  border:1px solid rgba(123,97,255,0.4);
+  box-shadow:0 0 25px rgba(0,0,0,.8);transition:.35s;
 }
 .project-card:hover{transform:translateY(-10px);box-shadow:0 0 35px rgba(255,106,213,0.6);}
 .project-card h3{color:#fff;margin-bottom:10px;}
 .project-card p{color:#cbd3ff;font-size:14px;}
-
-/* === Calculator and Clock === */
-/* === Calculator Modal === */
-#calcModal {
-  position: fixed;
-  top: 0; left: 0; width: 100%; height: 100%;
-  background: rgba(0, 0, 0, 0.6);
-  backdrop-filter: blur(6px);
-  display: none; justify-content: center; align-items: center;
-  z-index: 100;
-  animation: fadeIn 0.4s ease;
+.lux-btn {
+  margin-top:10px;
+  padding:10px 20px;
+  border:none;
+  border-radius:30px;
+  background:linear-gradient(135deg,#00eaff,#ff6ec7);
+  color:#000;font-weight:600;cursor:pointer;
+  transition:.3s;
 }
-.calc-popup {
-  background: rgba(10, 10, 30, 0.9);
-  border: 1px solid rgba(123, 97, 255, 0.5);
-  border-radius: 20px;
-  padding: 25px;
-  box-shadow: 0 0 35px rgba(123, 97, 255, 0.5);
-  width: 300px;
-  animation: popUp 0.5s ease;
-}
-.close-btn {
-  float: right;
-  cursor: pointer;
-  color: #ff6ad5;
-  font-size: 24px;
-  font-weight: bold;
-}
-.close-btn:hover { color: #4ef3ff; }
+.lux-btn:hover{transform:scale(1.07);box-shadow:0 0 30px rgba(0,234,255,0.7);}
 
-@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
-@keyframes popUp { from { transform: scale(0.8); opacity: 0; } to { transform: scale(1); opacity: 1; } }
-
-#clockDisplay{font-size:28px;letter-spacing:2px;color:#4ef3ff;text-align:center;}
+/* === Popup Modals === */
+#clockModal,#calcModal {
+  position:fixed;top:0;left:0;width:100%;height:100%;
+  background:rgba(0,0,0,0.6);backdrop-filter:blur(6px);
+  display:none;justify-content:center;align-items:center;
+  z-index:100;
+}
+.popup-box {
+  background:rgba(10,10,30,0.9);
+  border:1px solid rgba(123,97,255,0.5);
+  border-radius:20px;
+  padding:25px;width:300px;text-align:center;
+  box-shadow:0 0 35px rgba(123,97,255,0.5);
+}
+.close-btn {float:right;cursor:pointer;color:#ff6ad5;font-size:24px;font-weight:bold;}
+.close-btn:hover{color:#4ef3ff;}
+.popup-clock {font-size:36px;letter-spacing:2px;color:#4ef3ff;text-shadow:0 0 20px rgba(78,243,255,0.6);margin:20px 0;}
 .calc-display{background:#000;color:#4ef3ff;padding:8px 12px;font-size:18px;text-align:right;border-radius:6px;}
 .calc-btns{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:10px;}
-.calc-btn{
- padding:10px;border:none;border-radius:8px;background:#1b1b2b;color:#fff;font-weight:600;cursor:pointer;
- transition:.3s;
-}
+.calc-btn{padding:10px;border:none;border-radius:8px;background:#1b1b2b;color:#fff;font-weight:600;cursor:pointer;transition:.3s;}
 .calc-btn:hover{background:#4ef3ff;color:#111;}
-/* === Pop-up Modal Base === */
-#clockModal, #calcModal {
-  position: fixed;
-  top: 0; left: 0; width: 100%; height: 100%;
-  background: rgba(0, 0, 0, 0.6);
-  backdrop-filter: blur(6px);
-  display: none; justify-content: center; align-items: center;
-  z-index: 100;
-  animation: fadeIn 0.4s ease;
-}
-
-/* === Popup Glass Box === */
-.popup-box {
-  background: rgba(10, 10, 30, 0.9);
-  border: 1px solid rgba(123, 97, 255, 0.5);
-  border-radius: 20px;
-  padding: 25px;
-  box-shadow: 0 0 35px rgba(123, 97, 255, 0.5);
-  width: 300px;
-  text-align: center;
-  animation: popUp 0.5s ease;
-}
-.popup-box h3 {
-  margin-bottom: 15px;
-  background: linear-gradient(90deg,#4ef3ff,#7b61ff,#ff6ad5);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-}
-
-/* === Close Button === */
-.close-btn {
-  float: right;
-  cursor: pointer;
-  color: #ff6ad5;
-  font-size: 24px;
-  font-weight: bold;
-}
-.close-btn:hover { color: #4ef3ff; }
-
-/* === Clock Style === */
-.popup-clock {
-  font-size: 36px;
-  letter-spacing: 2px;
-  color: #4ef3ff;
-  text-shadow: 0 0 20px rgba(78,243,255,0.6);
-  margin: 20px 0;
-}
-
-/* Animations */
-@keyframes fadeIn { from {opacity:0;} to {opacity:1;} }
-@keyframes popUp { from {transform:scale(0.8);opacity:0;} to {transform:scale(1);opacity:1;} }
-
 
 /* === Contact === */
-./* === Contact Page Luxury Style === */
-.contact-box {
-  background: rgba(255, 255, 255, 0.1);
-  backdrop-filter: blur(15px);
-  border: 1px solid rgba(255, 255, 255, 0.25);
-  border-radius: 20px;
-  width: 90%;
-  max-width: 400px;
-  padding: 35px;
-  color: white;
-  box-shadow: 0 0 25px rgba(255, 255, 255, 0.2);
-  animation: fadeIn 1s ease;
+.contact {text-align:center;}
+.contact-container {display:flex;justify-content:center;}
+form {display:flex;flex-direction:column;width:300px;margin:auto;}
+input,textarea{
+ width:100%;margin-bottom:15px;padding:12px;border:none;border-radius:10px;
+ background:rgba(255,255,255,0.08);color:#fff;font-size:14px;
+ border:1px solid rgba(255,255,255,0.2);outline:none;
 }
-
-@keyframes fadeIn {
-  from { opacity: 0; transform: translateY(30px); }
-  to { opacity: 1; transform: translateY(0); }
+input:focus,textarea:focus{background:rgba(255,255,255,0.15);box-shadow:0 0 10px rgba(0,234,255,0.5);}
+textarea{resize:none;height:100px;}
+button{
+ padding:12px;border:none;border-radius:30px;font-weight:600;cursor:pointer;
+ background:linear-gradient(135deg,#00eaff,#ff6ec7);color:#000;transition:0.3s;
 }
-
-.contact-box h2 {
-  text-align: center;
-  font-size: 28px;
-  margin-bottom: 15px;
-  background: linear-gradient(90deg, #00eaff, #ff6ec7, #ffb347);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-}
-
-.contact-box p {
-  text-align: center;
-  font-size: 14px;
-  color: #eee;
-  margin-bottom: 25px;
-}
-
-/* ===== Form ===== */
-form {
-  display: flex;
-  flex-direction: column;
-}
-
-input, textarea {
-  width: 100%;
-  margin-bottom: 15px;
-  padding: 12px;
-  border: none;
-  border-radius: 10px;
-  background: rgba(255, 255, 255, 0.08);
-  color: #fff;
-  font-size: 14px;
-  outline: none;
-  transition: 0.3s;
-  border: 1px solid rgba(255,255,255,0.2);
-}
-
-input:focus, textarea:focus {
-  background: rgba(255, 255, 255, 0.15);
-  box-shadow: 0 0 10px rgba(0, 234, 255, 0.5);
-}
-
-textarea {
-  resize: none;
-  height: 100px;
-}
-
-button {
-  padding: 12px;
-  border: none;
-  border-radius: 30px;
-  font-weight: 600;
-  cursor: pointer;
-  background: linear-gradient(135deg, #00eaff, #ff6ec7);
-  color: #000;
-  transition: 0.3s;
-}
-
-button:hover {
-  transform: scale(1.05);
-  box-shadow: 0 0 25px rgba(255,255,255,0.3);
-}
-
-#thank {
-  text-align: center;
-  color: #00eaff;
-  margin-top: 10px;
-  font-size: 14px;
-  display: none;
-}
-
-/* ===== Social Links ===== */
-.socials {
-  text-align: center;
-  margin-top: 25px;
-}
-
-.socials a {
-  text-decoration: none;
-  color: #fff;
-  font-size: 20px;
-  margin: 0 10px;
-  transition: 0.3s;
-}
-
-.socials a:hover {
-  color: #ffb347;
-  text-shadow: 0 0 15px #ffb347;
-}
-/* Form Styling */
-.glass-form {
-  flex: 1 1 400px;
-  background: rgba(8, 10, 30, 0.7);
-  border-radius: 20px;
-  padding: 30px 35px;
-  border: 1px solid rgba(120, 140, 255, 0.35);
-  box-shadow: 0 0 25px rgba(123, 97, 255, 0.25);
-  backdrop-filter: blur(18px);
-  animation: fadeInUp 1.3s ease;
-}
-
-.form-group {
-  margin-bottom: 20px;
-}
-
-.glass-form input,
-.glass-form textarea {
-  width: 100%;
-  padding: 12px 15px;
-  border-radius: 10px;
-  background: rgba(4, 6, 20, 0.85);
-  border: 1px solid rgba(140, 160, 255, 0.4);
-  color: #e5e8ff;
-  font-size: 15px;
-  transition: 0.4s;
-}
-
-.glass-form input:focus,
-.glass-form textarea:focus {
-  outline: none;
-  border-color: #4ef3ff;
-  box-shadow: 0 0 20px rgba(78, 243, 255, 0.4);
-}
-
-.send-btn {
-  width: 100%;
-  border-radius: 40px;
-  position: relative;
-  overflow: hidden;
-}
-
-.send-btn::after {
-  content: "";
-  position: absolute;
-  top: 0; left: -100%;
-  width: 100%; height: 100%;
-  background: linear-gradient(120deg, transparent, rgba(255,255,255,0.3), transparent);
-  transition: 0.6s;
-}
-
-.send-btn:hover::after {
-  left: 100%;
-}
-
-/* Responsive */
-@media (max-width: 850px) {
-  .contact-container {
-    flex-direction: column;
-    align-items: center;
-  }
-  .contact-info, .glass-form {
-    width: 90%;
-  }
-}
-
-/* Animation */
-@keyframes fadeInUp {
-  from { opacity: 0; transform: translateY(60px); }
-  to { opacity: 1; transform: translateY(0); }
-}
-
+button:hover{transform:scale(1.05);box-shadow:0 0 25px rgba(255,255,255,0.3);}
+#thank{text-align:center;color:#00eaff;margin-top:10px;font-size:14px;display:none;}
 </style>
 </head>
+
 <body>
 <canvas id="bgCanvas"></canvas>
 
@@ -637,121 +293,54 @@ button:hover {
 </header>
 
 <main class="content">
-  <!-- Hero -->
-  <section id="home" class="hero">
-  <!-- Floating shapes background -->
+<section id="home" class="hero">
   <div class="floating-bg">
     <span class="circle"></span>
     <span class="circle"></span>
     <span class="circle"></span>
   </div>
-
   <div class="hero-content">
     <h1 class="type-text" id="typeText"></h1>
-    <h3>
-      I'm <span style="color:#00eaff;font-weight:600;">Tushar</span>, a creative front-end designer 
-      passionate about crafting colorful, dynamic, and modern web experiences.
-    </h3>
-  
+    <h3>I'm <span style="color:#00eaff;font-weight:600;">Tushar</span>, a creative front-end designer passionate about crafting colorful, dynamic, and modern web experiences.</h3>
   </div>
 </section>
-
-
-  <!-- About -->
-  <div class="bg-gradient"></div>
 
 <section id="about" class="about-section">
   <h1>About Me 👋</h1>
- <p>
-    Hi, I'm <b style="color:#00eaff;">Tushar</b> — an IT student passionate about crafting creative, interactive, and modern web experiences.  
-    I believe in combining <b>technology and design</b> to build beautiful, functional digital products that engage users.
-  </p>
-
-  <p>
-    I specialize in <strong>Front-End Development</strong>, using <b>HTML, CSS, JavaScript</b>, and creative animations to bring ideas to life.  
-    I enjoy experimenting with layouts, transitions, and UI concepts to make each project visually unique.
-  </p>
-
-  <p>
-    In my free time, I work on mini-projects like <b>interactive calculators</b>, <b>digital clocks</b>, and <b>portfolio animations</b> —  
-    constantly learning and pushing creative boundaries.
-  </p>
-
+  <p>Hi, I'm <b style="color:#00eaff;">Tushar</b> — an IT student passionate about crafting creative, interactive, and modern web experiences.</p>
+  <p>I specialize in <strong>Front-End Development</strong>, using <b>HTML, CSS, JavaScript</b>, and creative animations to bring ideas to life.</p>
+  <p>In my free time, I work on mini-projects like calculators, clocks, and portfolio animations.</p>
   <div class="about-cards">
-    <div class="card">
-      <h3>🎓 Education</h3>
-      <p>Currently pursuing BCA in Information Technology. Focused on web design and development.</p>
-    </div>
-    <div class="card">
-      <h3>💡 Interests</h3>
-      <p>UI/UX design, modern CSS effects, front-end frameworks, and interactive visuals.</p>
-    </div>
-    <div class="card">
-      <h3>🚀 Mission</h3>
-      <p>To innovate the digital experience by designing websites that tell stories through interactivity and motion.</p>
-    </div>
+    <div class="card"><h3>🎓 Education</h3><p>Currently pursuing BCA in Information Technology.</p></div>
+    <div class="card"><h3>💡 Interests</h3><p>UI/UX design, CSS effects, and front-end frameworks.</p></div>
+    <div class="card"><h3>🚀 Mission</h3><p>To design websites that tell stories through motion.</p></div>
   </div>
 </section>
 
-
-
-  <!-- Skills -->
-  <section id="skills" class="section skill-section">
+<section id="skills" class="section skill-section">
   <h2 class="section-title">My Skills ⚙️</h2>
-
-  <div class="skills-intro">
-    <p>
-      I’m continuously learning and exploring new technologies.  
-      These are the tools and skills I’m most comfortable with while building modern, colorful, and responsive websites.
-    </p>
-  </div>
-
+  <div class="skills-intro"><p>I’m continuously learning and exploring new technologies.</p></div>
   <div class="skills-grid">
-    <div class="skill-card">
-      <h3>HTML</h3>
-      <div class="bar"><span class="fill" style="--width: 95%"></span></div>
-      <p>Structure & layout for clean, semantic web pages.</p>
-    </div>
-
-    <div class="skill-card">
-      <h3>CSS</h3>
-      <div class="bar"><span class="fill" style="--width: 90%"></span></div>
-      <p>Modern designs using flexbox, grid, gradients, and animations.</p>
-    </div>
-
-    <div class="skill-card">
-      <h3>JavaScript</h3>
-      <div class="bar"><span class="fill" style="--width: 85%"></span></div>
-      <p>Logic & interactivity to make pages dynamic and alive.</p>
-    </div>
-
-    
+    <div class="skill-card"><h3>HTML</h3><div class="bar"><span class="fill" style="--width:95%"></span></div><p>Clean structure for web pages.</p></div>
+    <div class="skill-card"><h3>CSS</h3><div class="bar"><span class="fill" style="--width:90%"></span></div><p>Modern, responsive design.</p></div>
+    <div class="skill-card"><h3>JavaScript</h3><div class="bar"><span class="fill" style="--width:85%"></span></div><p>Dynamic interactivity and logic.</p></div>
+  </div>
 </section>
 
-
-  <!-- Projects -->
- <!-- ===== PROJECTS SECTION ===== -->
 <section id="projects" class="section glass">
   <h2 class="section-title">Projects</h2>
   <div class="project-grid">
-
-    <!-- CLOCK PROJECT -->
     <div class="project-card">
-      <h3>Digital Clock</h3>
-      <p>A modern glass clock that shows real-time hours, minutes, and seconds.</p>
+      <h3>Digital Clock</h3><p>Modern glass-style live clock.</p>
       <button class="lux-btn" onclick="openClock()">Open Clock</button>
     </div>
-
-    <!-- CALCULATOR PROJECT -->
     <div class="project-card">
-      <h3>Calculator</h3>
-      <p>A beautiful glass calculator built using JavaScript and animations.</p>
+      <h3>Calculator</h3><p>Beautiful glass calculator with animations.</p>
       <button class="lux-btn" onclick="openCalc()">Open Calculator</button>
     </div>
-
   </div>
 
-  <!-- CLOCK MODAL -->
+  <!-- Clock Modal -->
   <div id="clockModal">
     <div class="popup-box">
       <span class="close-btn" onclick="closeClock()">×</span>
@@ -760,7 +349,7 @@ button:hover {
     </div>
   </div>
 
-  <!-- CALCULATOR MODAL -->
+  <!-- Calculator Modal -->
   <div id="calcModal">
     <div class="popup-box">
       <span class="close-btn" onclick="closeCalc()">×</span>
@@ -790,37 +379,24 @@ button:hover {
     </div>
   </div>
 </section>
-<!-- ===== END OF PROJECT SECTION ===== -->
 
-
-<!-- ===== CONTACT SECTION ===== -->
 <section id="contact" class="section contact">
   <h2 class="section-title">Get in Touch</h2>
-
   <div class="contact-container">
-    <div class="contact-info">
-      <h3>Let’s Connect 💬</h3>
-     <h2>Contact Me</h2>
-  <p>Let’s collaborate or just say hello 👋</p>
-
-  <form id="contactForm">
-    <input type="text" placeholder="Your Name" required>
-    <input type="email" placeholder="Your Email" required>
-    <textarea placeholder="Your Message" required></textarea>
-    <button type="submit">Send Message </button>
-    <div id="thank">Message Sent Successfully!</div>
-  </form>
-
-</div>
+    <form id="contactForm">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+      <div id="thank">Message Sent Successfully!</div>
+    </form>
+  </div>
 </section>
-<!-- ===== END OF CONTACT SECTION ===== -->
-
-
 </main>
 
-<!-- === Three.js 3D Background (Cubes) + JS Logic === -->
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script>
+/* === 3D BACKGROUND === */
 const canvas=document.getElementById("bgCanvas");
 const scene=new THREE.Scene();
 const camera=new THREE.PerspectiveCamera(75,innerWidth/innerHeight,0.1,1000);
@@ -857,107 +433,62 @@ function animate(){requestAnimationFrame(animate);
 animate();
 window.addEventListener("resize",()=>{renderer.setSize(innerWidth,innerHeight);camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();});
 
-/* scroll reveal */
-const sections=document.querySelectorAll(".section");
-window.addEventListener("scroll",()=>{sections.forEach(sec=>{const r=sec.getBoundingClientRect();if(r.top<window.innerHeight-100)sec.classList.add("show");});});
+/* === CALCULATOR === */
+let calcDisplay=document.getElementById("calcDisplay");
+let calcInput="";
+function openCalc(){document.getElementById("calcModal").style.display="flex";}
+function closeCalc(){document.getElementById("calcModal").style.display="none";}
+function append(char){calcInput+=char;calcDisplay.textContent=calcInput;}
+function clearCalc(){calcInput="";calcDisplay.textContent="0";}
+function delChar(){calcInput=calcInput.slice(0,-1);calcDisplay.textContent=calcInput||"0";}
+function calculate(){
+ try{
+  let result=eval(calcInput.replace(/÷/g,'/').replace(/×/g,'*'));
+  calcDisplay.textContent=result;
+  calcInput=String(result);
+ }catch{
+  calcDisplay.textContent="Error";calcInput="";
+ }
+}
 
-/* nav highlight */
-const navLinks=document.querySelectorAll(".nav-link");
-window.addEventListener("scroll",()=>{
- let current="";
- sections.forEach(sec=>{const top=sec.offsetTop-130;if(scrollY>=top)current=sec.id;});
- navLinks.forEach(l=>{l.classList.remove("active");if(l.href.includes(current))l.classList.add("active");});
+/* === CLOCK === */
+function openClock(){document.getElementById("clockModal").style.display="flex";}
+function closeClock(){document.getElementById("clockModal").style.display="none";}
+function updateClock(){
+ const now=new Date();
+ const h=String(now.getHours()).padStart(2,'0');
+ const m=String(now.getMinutes()).padStart(2,'0');
+ const s=String(now.getSeconds()).padStart(2,'0');
+ document.getElementById("clockDisplay").innerText=`${h}:${m}:${s}`;
+}
+setInterval(updateClock,1000);updateClock();
+
+/* === CONTACT FORM === */
+document.getElementById("contactForm").addEventListener("submit", e=>{
+ e.preventDefault();e.target.reset();
+ const thank=document.getElementById("thank");
+ thank.style.display="block";
+ setTimeout(()=>thank.style.display="none",3000);
 });
 
-/* contact form fake send */
-const form = document.getElementById("contactForm");
-const thankyou = document.getElementById("thankyouMsg");
-form.addEventListener("submit", e => {
-  e.preventDefault();
-  form.reset();
-  thankyou.style.display = "block";
-  setTimeout(() => thankyou.style.display = "none", 4000);
-});
-
-/* Digital Clock */
-// === Clock Popup Controls ===
-function openClock() {
-  document.getElementById("clockModal").style.display = "flex";
-}
-function closeClock() {
-  document.getElementById("clockModal").style.display = "none";
-}
-
-// === Calculator Popup Controls ===
-function openCalc() {
-  document.getElementById("calcModal").style.display = "flex";
-}
-function closeCalc() {
-  document.getElementById("calcModal").style.display = "none";
-}
-
-// === Clock Update Function ===
-function updateClock() {
-  const now = new Date();
-  const h = String(now.getHours()).padStart(2, '0');
-  const m = String(now.getMinutes()).padStart(2, '0');
-  const s = String(now.getSeconds()).padStart(2, '0');
-  document.getElementById("clockDisplay").innerText = `${h}:${m}:${s}`;
-}
-setInterval(updateClock, 1000);
-updateClock();
-
-
-/* Calculator */
-// === Calculator Popup Controls ===
-function openCalc() {
-  document.getElementById("calcModal").style.display = "flex";
-}
-function closeCalc() {
-  document.getElementById("calcModal").style.display = "none";
-}
-document.getElementById("contactForm").addEventListener("submit", (e) => {
-  e.preventDefault();
-  e.target.reset();
-  const thank = document.getElementById("thank");
-  thank.style.display = "block";
-  setTimeout(() => thank.style.display = "none", 3000);
-});
-// ===== Typing Effect for Tushar =====
-const text = ["Creative Designer", "Front-End Developer", "Web Innovator"];
-let index = 0, char = 0;
-const speed = 120;
-const typeText = document.getElementById("typeText");
-
-function typing() {
-  if (char < text[index].length) {
-    typeText.innerHTML = text[index].substring(0, char + 1);
-    char++;
-    setTimeout(typing, speed);
-  } else {
-    setTimeout(() => {
-      char = 0;
-      index = (index + 1) % text.length;
-      typing();
-    }, 1500);
-  }
+/* === TYPEWRITER EFFECT === */
+const text=["Creative Designer","Front-End Developer","Web Innovator"];
+let index=0,char=0;
+const speed=120;
+const typeText=document.getElementById("typeText");
+function typing(){
+ if(char<text[index].length){
+  typeText.innerHTML=text[index].substring(0,char+1);
+  char++;setTimeout(typing,speed);
+ }else{
+  setTimeout(()=>{char=0;index=(index+1)%text.length;typing();},1500);
+ }
 }
 typing();
 
-// Animate skill bars on scroll
-function revealSkills() {
-  const skillSection = document.querySelector("#skills");
-  const fills = document.querySelectorAll(".fill");
-  const position = skillSection.getBoundingClientRect().top;
-  const windowHeight = window.innerHeight;
-
-  if (position < windowHeight - 100) {
-    fills.forEach(bar => bar.style.animation = "fillAnim 2s ease forwards");
-  }
-}
-
-window.addEventListener("scroll", revealSkills);
+/* === SCROLL ANIMATION === */
+const sections=document.querySelectorAll(".section");
+window.addEventListener("scroll",()=>{sections.forEach(sec=>{const r=sec.getBoundingClientRect();if(r.top<window.innerHeight-100)sec.classList.add("show");});});
 </script>
 </body>
 </html>
-
